@@ -19,18 +19,20 @@ mkdir my-project
 cd my-project
 ```
 # Savoir installer un logiciel sur ton système
-````tabs
-!--- Ubuntu
-```bash
-sudo apt install <something>
-```
-!--- Mac OS
+
+- Ubuntu :
+    ```bash
+    sudo apt install <something>
+    ```
+- macOS :
 ```bash
 brew install <something>
 ```
-!--- Windows
-Télécharger le programme d'installation et double-cliquer dessus.
-````
+
+- Windows :
+    Télécharger le programme d'installation et double-cliquer dessus.
+
+
 `````
 
 ## Introduction
@@ -63,18 +65,7 @@ Tu as 4 fichiers dans ton répertoire :
 
 Je te propose une autre représentation :
 
-```mermaid
-%%{init: { 'themeVariables': {
-              'commitLabelFontSize': '14px'
-       } } }%%
-gitGraph
-    commit id: "version 1"
-    branch corrections
-    commit id: "version ok"
-    checkout main
-    commit id: "2023-09-18"
-    merge corrections id: "version ok ok"
-```
+![Git graph - version 1, corrections, version ok, 2023-09-18, version ok ok](images/git-graph.png)
 
 Et une petite histoire pour aller avec :
 
@@ -100,7 +91,7 @@ Pour résumer, voici ce que tu peux faire avec la gestion de versions :
 
 Dans un premier temps, tu vas utiliser une plateforme en ligne pour gérer des fichiers : GitHub.
 
-[Voir la ressource "Git/GitHub 1 : Découvrir GitHub"](https://simplonco.github.io/dev-web-git-github-1-decouvrir-github/)
+- [Voir la ressource "Git/GitHub 1 : Découvrir GitHub"](https://simplonco.github.io/dev-web-git-github-1-decouvrir-github/)
 
 ## Utiliser Git en local
 
@@ -110,13 +101,13 @@ Maintenant que tu as découvert GitHub, tu peux reproduire les mêmes opération
 
 Commence par installer Git et familiarise-toi avec les principales commandes.
 
-[Voir la ressource "Git/GitHub 2 : Git en local"](https://simplonco.github.io/dev-web-git-github-2-git-en-local/)
+- [Voir la ressource "Git/GitHub 2 : Git en local"](https://simplonco.github.io/dev-web-git-github-2-git-en-local/)
 
 ### Lier Git et GitHub
 
 Git sur ta machine et GitHub en ligne : en liant les deux, tu pourras sauvegarder ton travail sur un serveur et partager tes projets.
 
-[Voir la ressource "Git/GitHub 3 : Remote"](https://simplonco.github.io/dev-web-git-github-3-remote/)
+- [Voir la ressource "Git/GitHub 3 : Remote"](https://simplonco.github.io/dev-web-git-github-3-remote/)
 
 ## Mode collaboratif
 
